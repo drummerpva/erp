@@ -1,3 +1,5 @@
+import { Agency } from '@domain/entities/Agency.ts'
+
 export interface AgencyRepository {
   save(agency: Agency): Promise<Agency>
   list(): Promise<Agency[]>
