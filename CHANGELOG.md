@@ -1,3 +1,10 @@
+## [0.13.0](https://github.com/drummerpva/erp/compare/v0.12.0...v0.13.0) (2026-12-04)
+
+
+### Features
+
+* adicionado usecase para busca por id de agencia ([98a96b3](https://github.com/drummerpva/erp/commit/98a96b3c125a9b67e4447e1bcfcc22f1260dda71))
+
 ## [0.12.0](https://github.com/drummerpva/erp/compare/v0.11.6...v0.12.0) (2026-11-11)
 
 
@@ -10,6 +17,4 @@
 ## [0.11.5](https://github.com/drummerpva/erp/compare/v0.11.4...v0.11.5) (2026-10-30)
 
 ## [0.11.4](https://github.com/drummerpva/erp/compare/v0.11.3...v0.11.4) (2026-10-23)
-
-## [0.11.3](https://github.com/drummerpva/erp/compare/v0.11.2...v0.11.3) (2026-10-16)
 
