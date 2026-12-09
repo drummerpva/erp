@@ -1,3 +1,11 @@
+## [0.14.0](https://github.com/drummerpva/erp/compare/v0.13.0...v0.14.0) (2026-12-09)
+
+
+### Features
+
+* adicionado usecase para listar as agencias ([553890f](https://github.com/drummerpva/erp/commit/553890f7cd4e04d6d2949ee51373ed2e90dfa6be))
+* adicionado usecase para remover uma agencia ([0cda19e](https://github.com/drummerpva/erp/commit/0cda19e97e62ca45a07b19ac7a25636e03736abf))
+
 ## [0.13.0](https://github.com/drummerpva/erp/compare/v0.12.0...v0.13.0) (2026-12-04)
 
 
@@ -15,6 +23,4 @@
 ## [0.11.6](https://github.com/drummerpva/erp/compare/v0.11.5...v0.11.6) (2026-11-04)
 
 ## [0.11.5](https://github.com/drummerpva/erp/compare/v0.11.4...v0.11.5) (2026-10-30)
-
-## [0.11.4](https://github.com/drummerpva/erp/compare/v0.11.3...v0.11.4) (2026-10-23)
 
