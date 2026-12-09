@@ -34,7 +34,36 @@ test('Deve salvar uma agência corretamente', async () => {
   expect(createdAgency.getBankId()).toBe(agency.getBankId())
   const savedAgency = await sut.findById(createdAgency.getAgencyId())
   expect(savedAgency).toBeTruthy()
-  expect(savedAgency.getAgencyId()).toBe(createdAgency.getAgencyId())
+  expect(savedAgency?.getAgencyId()).toBe(createdAgency.getAgencyId())
+  await sut.remove(createdAgency.getAgencyId())
+})
+test('Deve retornar a lista de agencias', async () => {
+  const agency = Agency.create({
+    name: 'Any Name',
+    number: '1234',
+    digit: '1',
+    phone: '44944332211',
+    contact: 'Any Contact',
+    manager: 'Any Manager',
+    obs: 'Any Obs',
+    bankId: 123,
+  })
+  const createdAgency = await sut.save(agency)
+  const agencyList = await sut.list()
+  const savedAgency = agencyList.find(
+    (agency) => agency.getAgencyId() === createdAgency.getAgencyId(),
+  )
+  expect(savedAgency).toBeTruthy()
+  expect(savedAgency).toBeInstanceOf(Agency)
+  expect(savedAgency?.getAgencyId()).toBeTruthy()
+  expect(savedAgency?.getName()).toBe(agency.getName())
+  expect(savedAgency?.getNumber()).toBe(agency.getNumber())
+  expect(savedAgency?.getDigit()).toBe(agency.getDigit())
+  expect(savedAgency?.getPhone()).toBe(agency.getPhone())
+  expect(savedAgency?.getContact()).toBe(agency.getContact())
+  expect(savedAgency?.getManager()).toBe(agency.getManager())
+  expect(savedAgency?.getObs()).toBe(agency.getObs())
+  expect(savedAgency?.getBankId()).toBe(agency.getBankId())
   await sut.remove(createdAgency.getAgencyId())
 })
 test('Deve buscar uma agência por ID corretamente', async () => {

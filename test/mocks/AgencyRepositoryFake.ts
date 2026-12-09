@@ -25,7 +25,7 @@ export class AgencyRepositoryFake implements AgencyRepository {
   }
 
   async list(): Promise<Agency[]> {
-    throw new Error('Method not implemented.')
+    return this.agencies
   }
 
   async remove(agencyId: number): Promise<void> {
