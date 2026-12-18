@@ -42,7 +42,22 @@ export class AgencyRepositoryFake implements AgencyRepository {
     return agency
   }
 
-  async update(): Promise<void> {
-    throw new Error('Method not implemented.')
+  async update(agencyUpdated: Agency): Promise<void> {
+    this.agencies = this.agencies.map((agency) => {
+      if (agency.getAgencyId() === agencyUpdated.getAgencyId()) {
+        return Agency.restore({
+          agencyId: agency.getAgencyId(),
+          name: agencyUpdated.getName(),
+          number: agencyUpdated.getNumber(),
+          digit: agencyUpdated.getDigit(),
+          phone: agencyUpdated.getPhone(),
+          contact: agencyUpdated.getContact(),
+          manager: agencyUpdated.getManager(),
+          obs: agencyUpdated.getObs(),
+          bankId: agencyUpdated.getBankId(),
+        })
+      }
+      return agency
+    })
   }
 }

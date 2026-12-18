@@ -51,6 +51,34 @@ export class Agency extends AggregateRoot {
     return this.bankId
   }
 
+  setName(newName: string) {
+    this.name = newName
+  }
+
+  setNumber(newNumber: string) {
+    this.number = newNumber
+  }
+
+  setDigit(newDigit: string) {
+    this.digit = newDigit
+  }
+
+  setPhone(newPhone: string) {
+    this.phone = newPhone
+  }
+
+  setContact(newContact: string) {
+    this.contact = newContact
+  }
+
+  setManager(newManager: string) {
+    this.manager = newManager
+  }
+
+  setObs(newObs: string) {
+    this.obs = newObs
+  }
+
   static create({
     name,
     number,
