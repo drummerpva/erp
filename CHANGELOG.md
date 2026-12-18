@@ -1,3 +1,10 @@
+## [0.15.0](https://github.com/drummerpva/erp/compare/v0.14.0...v0.15.0) (2026-12-18)
+
+
+### Features
+
+* criado usecase para atualizar dados da agencia ([afb2b73](https://github.com/drummerpva/erp/commit/afb2b7349a250da70704e6707b1ff331cf78280a))
+
 ## [0.14.0](https://github.com/drummerpva/erp/compare/v0.13.0...v0.14.0) (2026-12-09)
 
 
@@ -21,6 +28,4 @@
 * garantindo que a agencia seja persistida ([4d8a3c3](https://github.com/drummerpva/erp/commit/4d8a3c3057925603d6f2ba5c0fe0cded82d0e215))
 
 ## [0.11.6](https://github.com/drummerpva/erp/compare/v0.11.5...v0.11.6) (2026-11-04)
-
-## [0.11.5](https://github.com/drummerpva/erp/compare/v0.11.4...v0.11.5) (2026-10-30)
 
